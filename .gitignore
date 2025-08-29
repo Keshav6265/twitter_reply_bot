@@ -1,0 +1,30 @@
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# Environment Variables
+.env
+.env.local
+
+# Large zip files
+*.zip
+
+# Bot generated files
+cookies.json
+debug_*.png
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# JSON data files (if they contain sensitive info)
+response.json
+all_bots.json
+new_bots.json
+
+# OS files
+.DS_Store
+Thumbs.dblambda_bot/node_modules/
+node_modules/
